@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>C.CUBE動画サービス コード生成ツール</title>
+  <meta name="viewport" content="width=device-width">
+  <style>
+  body {
+    font-family: sans-serif;
+  }
+  </style>
+</head>
+
+<body>
+
+<h1>C.CUBE動画サービス コード生成ツール</h1>
+
+<p>運用時に必要なURLや埋め込みコードを1クリックで生成します。</p>
+
+
+<h2>ブックマークレット</h2>
+
+<p><a href="javascript:(function(){var%20id=document.selection%3Fdocument.selection.createRange().text:document.getSelection().toString().trim();var%20title='動画のURLを生成しました';var%20url='https://video.ccube.co.jp/apps/movie/'+id;var%20alert='動画のIDを選択した状態で実行してください';if(id){window.prompt(title,url)}else{window.alert(alert)}void%200}())">動画URL生成</a></p>
+<p><a href="javascript:(function(){var%20id=document.selection%3Fdocument.selection.createRange().text:document.getSelection().toString().trim();var%20title='動画のHTMLタグを生成しました';var%20url='%3Cdiv%20class=%22video-g%22%20data-video=%22'+id.trim()+'%22%3E%3C/div%3E';var%20alert='動画のIDを選択した状態で実行してください';if(id){window.prompt(title,url)}else{window.alert(alert)}void%200}())">動画HTMLタグ生成</a></p>
+<p><a href="javascript:(function(){var%20id=document.selection%3Fdocument.selection.createRange().text:document.getSelection().toString().trim();var%20title='動画のショートコードを生成しました';var%20url='[ccube-video%20id='+id.trim()+']';var%20alert='動画のIDを選択した状態で実行してください';if(id){window.prompt(title,url)}else{window.alert(alert)}void%200}())">動画ショートコード生成</a></p>
+<h2>ブックマークレットテスト用動画ID</h2>
+<p>G3PZL91MTS</p>
+<p>G3PZJMMS6H</p>
+
+
+<h2>使い方</h2>
+
+<ol>
+  <li>上のリンクをブラウザのお気に入りバーにドラッグ&amp;ドロップしてブックマーク登録します。</li>
+  <li>動画のIDを選択状態（コピーではありません）にして、登録したブックマークレットをクリックします。</li>
+  <li>ダイアログボックスに生成されたURLやコードが表示されるので、コピーしてご利用ください。</li>
+</ol>
+<p><a href="https://video.ccube.co.jp/apps/movie/G3Q7CAILOZ">使い方を動画で見る</a></p>
+
+
+<h2>リンク</h2>
+
+<p><a href="https://video.ccube.co.jp/apps/upld/">動画管理画面</a></p>
+
+</body>
+</html>
+
